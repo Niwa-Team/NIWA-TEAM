@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Niwa Team - Agenda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="niwa.png" class="logo-small">
+    <h1>Niwa Team</h1>
+    <img src="niwa.png" class="logo-main">
+</header>
+
+<div class="calendar-container">
+
+    <div class="calendar-header">
+        <button onclick="previousMonth()">←</button>
+        <h2 id="monthYear"></h2>
+        <button onclick="nextMonth()">→</button>
+    </div>
+
+    <!-- JOURS SEMAINE -->
+    <div class="weekdays">
+        <div>lun.</div>
+        <div>mar.</div>
+        <div>mer.</div>
+        <div>jeu.</div>
+        <div>ven.</div>
+        <div>sam.</div>
+        <div>dim.</div>
+    </div>
+
+    <div class="calendar" id="calendar"></div>
+
+</div>
+
+<div class="event-panel">
+    <h2>Événements</h2>
+    <div id="eventList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

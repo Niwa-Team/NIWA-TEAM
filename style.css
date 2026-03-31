@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0e0e0e;
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+.logo-small {
+    width: 50px;
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.logo-main {
+    width: 120px;
+    margin-top: 10px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+/* CALENDRIER */
+.calendar-container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* JOURS SEMAINE */
+.weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    margin-top: 20px;
+    font-weight: bold;
+    color: #aaa;
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.day {
+    background: #1c1c1c;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.day:hover {
+    background: #2a2a2a;
+}
+
+/* JOUR AUJOURD'HUI (ROUGE ELEGANT + GLOW) */
+.today {
+    background: #b11226;
+    box-shadow: 0 0 15px rgba(177,18,38,0.7);
+    font-weight: bold;
+}
+
+/* JOUR SELECTIONNE */
+.selected {
+    background: white;
+    color: black;
+    font-weight: bold;
+}
+
+/* PANEL EVENEMENTS */
+.event-panel {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.event {
+    background: #2a2a2a;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center; /* pour centrer le titre et l'image */
+}
+
+.event img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+    margin: 5px auto;
+}
